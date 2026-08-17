@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(PashaKit VERSION 0.1 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(Qt6 6.9 REQUIRED COMPONENTS Quick)
+
+qt_standard_project_setup(REQUIRES 6.9)
+
+
+add_subdirectory(src)
+add_subdirectory(examples)
+
+
+

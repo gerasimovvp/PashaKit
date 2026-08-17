@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="54.982655mm"
+   height="54.982655mm"
+   viewBox="0 0 54.982653 54.982653"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   sodipodi:docname="sector_5.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#3d39ff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.38039216"
+     inkscape:pagecheckerboard="true"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:snap-intersection-paths="true"
+     inkscape:object-paths="true"
+     inkscape:snap-midpoints="true"
+     inkscape:snap-smooth-nodes="true"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:zoom="2"
+     inkscape:cx="-12.25"
+     inkscape:cy="273.5"
+     inkscape:window-width="2560"
+     inkscape:window-height="1368"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <sodipodi:guide
+       position="-30.351635,20.078466"
+       orientation="0,-1"
+       id="guide994" />
+    <sodipodi:guide
+       position="23.729496,74.159605"
+       orientation="1,0"
+       id="guide996" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2">
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient8782">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop8778" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop8780" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient8782"
+       id="linearGradient8784"
+       x1="113.19688"
+       y1="81.983635"
+       x2="81.857086"
+       y2="120.76595"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(13.204052,-18.090505)" />
+  </defs>
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-77.828794,-61.299532)">
+    <path
+       style="fill:url(#linearGradient8784);fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-dashoffset:73.7008"
+       id="path8542"
+       sodipodi:type="arc"
+       sodipodi:cx="95.061134"
+       sodipodi:cy="102.67545"
+       sodipodi:rx="55.668018"
+       sodipodi:ry="55.668018"
+       sodipodi:start="4.712389"
+       sodipodi:end="5.969026"
+       sodipodi:arc-type="slice"
+       d="M 95.061134,47.007435 A 55.668018,55.668018 0 0 1 148.00457,85.473087 L 95.061134,102.67545 Z"
+       transform="rotate(9)" />
+  </g>
+</svg>
